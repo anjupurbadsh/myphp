@@ -1,11 +1,13 @@
 <?php
-// Ini adalah cara membuat variabel di PHP. 
-// Tanda dolar ($) digunakan untuk mendeklarasikan variabel.
 $pesan = "Hello World!";
-$nama = "FAP"; 
+$nama = "F. Anjulius Purba";
+$npm = "2402050113";
+$matakuliah = "Pemrograman Web";
+$harapan = "Semoga saya bisa memahami frontend dan backend setelah selesai mempelajari matakuliah ini!!!";
 
-// Perintah 'echo' digunakan untuk menampilkan teks atau isi variabel ke layar.
-echo $pesan;
-echo "<br>"; // Ini kode HTML untuk membuat baris baru (Enter)
-echo "Tugas ini dikerjakan oleh: " . $nama;
+echo "<h2>" . $pesan . "</h2>";
+echo "Tugas ini dikerjakan oleh: <b>" . $nama . "</b><br>";
+echo "NPM: <b>" . $npm . "</b><br>";
+echo "Mata Kuliah: <b>" . $matakuliah . "</b><br><br>";
+echo "<i>\"" . $harapan . "\"</i>";
 ?>
